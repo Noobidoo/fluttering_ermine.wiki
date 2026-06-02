@@ -54,5 +54,4 @@ Include:
 - **Screenshot / recording** if visual
 - **Device / OS / window size**
 - **Flutter logs** (`flutter logs`)
-- **Server logs** (`/home/noobs/stoatchat`)
-
+- **Server logs**
