@@ -40,7 +40,7 @@ Log in with valid credentials. For multi-user tests, use **two browser/device ta
 
 | Setting | Value |
 |---------|-------|
-| **Server** | Stoatchat at `/home/noobs/stoatchat` |
+| **Server** | Stoatchat, local instance or a live |
 | **API Base** | Set during login (`AuthState.apiBase`) |
 | **WebSocket** | `wss://<apiBase>/` |
 | **Autumn (files)** | `AuthState.autumnBase` |
