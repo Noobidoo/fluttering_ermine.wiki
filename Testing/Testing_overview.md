@@ -29,9 +29,9 @@ Log in with valid credentials. For multi-user tests, use **two browser/device ta
 | 4 | **Reply & Attachments** | [`reply-attachments.md`](reply-attachments.md) | Reply flow, file upload, image viewer |
 | 5 | **Composer** | [`composer.md`](composer.md) | Message input, typing indicators, mention autocomplete |
 | 6 | **Unread Tracking** | [`unread.md`](unread.md) | Channel unread dots, mention badges, mark as read, server dots |
-| 7 | **Voice** | [`voice.md`](voice.md) | Join/leave, mute, screen share, video grid, errors |
+| 7 | **Voice** | [`voice.md`](voice.md) | Join/leave, mute, screen share, video grid, errors, DeepFilter noise suppression, audio input device, integration tests |
 | 8 | **Social** | [`social.md`](social.md) | Member panel, member profiles, invite links |
-| 9 | **Settings** | [`settings.md`](settings.md) | Profile section, voice settings, navigation |
+| 9 | **Settings** | [`settings.md`](settings.md) | Profile section (identity, presence, bio, avatar, banner), server nickname, voice settings (output volume, audio input device, noise suppression, echo cancellation, AGC, DeepFilterNet), navigation, WebSocket live updates |
 | 10 | **Responsive & Edge Cases** | [`responsive-edge-cases.md`](responsive-edge-cases.md) | Layout breakpoints, loading/empty/error states, reconnection |
 
 ---
